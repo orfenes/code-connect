@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Prompt", sans-serif;
+  --color-page: #01080e;
+  --color-surface: #171d1f;
+  --color-field: #888888;
+  --color-primary: #81fe88;
+  --color-offwhite: #e1e1e1;
+  --color-chain: #0b1418;
+}
+
+body {
+  @apply bg-page font-sans text-offwhite;
+}
